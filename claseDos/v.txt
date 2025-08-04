@@ -1,0 +1,7 @@
+Variables
+|_>Js>interpretado
+    |_Var-no se usara :'( 
+    |_Let- :')
+    |_const-valores que no cambian
+
+    
